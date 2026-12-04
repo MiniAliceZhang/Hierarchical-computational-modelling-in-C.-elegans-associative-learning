@@ -1,0 +1,7 @@
+﻿step,operation
+initialise,"set start, heading, state WV; choose target by p_high; record selected value"
+per frame,"compute local salt concentration, gradient and speed; re-select target every 30 frames"
+WV update,"heading += sign * k_WV * R degrees + N(0, sigma_WV)"
+PR decision,"sample PR entry by logit; if entering, sample turn N(180, sigma_PR) and duration"
+boundary/pause,reflect at boundary with 30 deg noise; 0.005 pause probability for 10-30 frames
+record,"save x, y, speed, heading, state; 80 trajectories x 3 seeds per condition"

@@ -1,0 +1,5 @@
+﻿condition,training,test,main
+1 h,"1 g/L NaCl + food, 60 min",90 min recording; first 12 min fitted,yes
+4 h,"1 g/L NaCl + food, 240 min",90 min recording; first 12 min fitted,yes
+8 h,"1 g/L and 5 g/L alternating, 8 blocks x 60 min",90 min recording; first 12 min fitted,yes
+high salt,"5 g/L NaCl, 1/4/8 h",90 min recording; first 12 min fitted,descriptive only (Table 3.6)

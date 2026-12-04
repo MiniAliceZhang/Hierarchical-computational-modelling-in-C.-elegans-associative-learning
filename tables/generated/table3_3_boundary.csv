@@ -1,0 +1,6 @@
+﻿condition,model,parameter,value,side,bound
+4 h,RW-switch,w1,0.5,lower,0.5
+4 h,KRW-switch,c1,4.9999999999999964,upper,5.0
+8 h,KRW-switch,c1,1.0000000000000004e-06,lower,1e-06
+8 h,KRW-switch,a0,-6.0,lower,-6.0
+8 h,KRW-switch,a_dr,0.1,lower,0.1

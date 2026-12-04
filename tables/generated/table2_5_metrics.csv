@@ -1,0 +1,6 @@
+﻿metric,definition,range,what_it_answers
+held-out loss,mean held-out loss over 5 test folds,>=0,prediction within a condition
+capture score,weighted agreement of group-difference structure,0--1,descriptive group structure
+Cliff's delta,ordinal effect size between conditions,-1--1,effect magnitude
+Holm p,family-wise corrected pairwise p,0--1,significance of pairwise contrasts
+train-test gap,training loss minus held-out loss,can be negative,overfitting check

@@ -1,0 +1,13 @@
+﻿parameter,meaning,model,range
+w1,low-salt mean value; fixed to 0 when absent,all,0.5--5
+w2,high-salt mean value; fixed to 0 when absent,all,0.5--5
+c1,uncertainty of low-salt value,KRW / KRW-switch,1e-6--5
+c2,uncertainty of high-salt value; 0 when absent,KRW / KRW-switch,1e-6--5
+a0,baseline PR logit,switch,-6-- -1
+a_dr,deviation term in PR logit,switch,0.1--50
+a_reward,reward main effect in PR logit,switch,-3--3
+a_interaction,reward x deviation interaction,switch,-10--10
+k_WV,WV turn gain (deg/frame/reward),switch,0.1--20
+sigma_WV,WV turn noise (deg),switch,1--15
+sigma_PR,PR turn-angle noise (deg),switch,15--45
+amp_scale,non-switch turn-amplitude scale,non-switch,1--100

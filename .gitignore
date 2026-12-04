@@ -1,0 +1,32 @@
+# raw and large data
+data/*.pkl
+data/**/*.pkl
+data/*.csv
+data/**/*.csv
+!data/README.md
+
+# generated outputs
+figures/generated/
+outputs/
+*.pdf
+*.png
+!results/**/*.csv
+
+# curated thesis source/reference figures (needed for traceability)
+!figures/source/**/*.pdf
+!figures/source/**/*.png
+!figures/source/**/*.pptx
+!figures/reference/**/*.pdf
+!figures/reference/**/*.png
+
+# caches
+*_cache/
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.virtual_documents/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
